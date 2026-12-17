@@ -474,7 +474,7 @@ lambda 0: leaf -1.817, after eta = 0.1: -0.1817
 lambda 1: leaf -1.772, after eta = 0.1: -0.1772
 lambda 3: leaf -1.689, after eta = 0.1: -0.1689</pre>
       <h4>In my own project</h4>
-      <div class="bridge"><p><b>Bridge to my project.</b> My diabetes screening report used XGBoost with feature-importance explanations. A rebuilt model with 100 trees of depth 3 and a learning rate of 0.01 gets 78.6% of 154 held-out women right. The data are the Pima data: 768 women of Pima heritage, measured in the United States, so not data from Mumbai. The dials above are the ones I had to set. Read more in my <a href="https://rayhaan1345.github.io/projects/diabetes-screening/primer/">diabetes primer</a>.</p></div>
+      <div class="bridge"><p><b>Bridge to my project.</b> My diabetes screening report used XGBoost with feature-importance explanations. A rebuilt model with 100 trees of depth 3 and a learning rate of 0.01 gets 78.6% of 154 held-out women right. The data are the Pima data: 768 women of Pima heritage, measured in the United States, so not data from Mumbai. The dials above are the ones I had to set. Read more in my diabetes primer.</p></div>
       <h4>More questions</h4>
       <div class="recall">
         <details><summary>What does \(\gamma\) do?</summary><p>It subtracts a fixed cost from the gain of any split, so a split that improves the score by less than \(\gamma\) is not made.</p></details>
@@ -541,7 +541,7 @@ lambda 3: leaf -1.689, after eta = 0.1: -0.1689</pre>
       <h4>A column of random numbers as a control</h4>
       <p>A count includes the many small adjustments of questions that change almost no calls. A column of random numbers can be asked about often too. In a run with a column of normal random numbers added to the six measurements (from <code>np.random.default_rng(0).normal</code>), the trees ask about it 84 times. That is more than they ask about length (49), weight (68), depth (77), temperature (47) or month (34). Only girth (119) is asked about more. Shuffling the random column costs 0.8 points with a spread of 1.5 points over 50 shuffles, which is within the noise of the test.</p>
       <h4>In my own project</h4>
-      <div class="bridge"><p><b>Bridge to my project.</b> My <a href="https://rayhaan1345.github.io/projects/diabetes-screening/primer/">diabetes primer</a> shows the same pattern on the Pima data: the rebuilt model's trees ask about blood pressure 52 times, and shuffling it costs no accuracy. My report ranked inputs with XGBoost's importance chart, which counts questions.</p></div>
+      <div class="bridge"><p><b>Bridge to my project.</b> My diabetes primer shows the same pattern on the Pima data: the rebuilt model's trees ask about blood pressure 52 times, and shuffling it costs no accuracy. My report ranked inputs with XGBoost's importance chart, which counts questions.</p></div>
       <h4>Common mistakes</h4>
       <div class="debug">
     <p><b>Debug tip.</b> Rank the inputs by one measure and then check the top three with another. A shuffle test needs held-out sharks and many repeats, because one shuffle is noisy: run it 50 times and look at the spread of the dots. Plant a column of random numbers as a control.</p>
@@ -683,7 +683,7 @@ average score -0.24</pre>
     <p><b>Debug tip.</b> Check that the shares add up: the average score plus all the shares must equal the model's own score, as the two numbers 4.0 and 4.0 above do. If they differ, you may have mixed scores with probabilities.</p>
   </div>
       <h4>In my own project</h4>
-      <div class="bridge"><p><b>Bridge to my project.</b> My <a href="https://rayhaan1345.github.io/projects/diabetes-screening/">project page</a> has an "Explain one score" panel that runs this kind of calculation in the browser, and my <a href="https://rayhaan1345.github.io/projects/diabetes-screening/primer/">primer</a> builds the same idea for one woman's score.</p></div>
+      <div class="bridge"><p><b>Bridge to my project.</b> My project page has an "Explain one score" panel that runs this kind of calculation in the browser, and my primer builds the same idea for one woman's score.</p></div>
       <h4>More questions</h4>
       <div class="recall">
         <details><summary>Tag 4127 has a depth share of &minus;3.51 and a weight share of +0.63. What does the +0.63 say?</summary><p>On its own, the shark's weight pushed the score toward spadenose. The depth share of &minus;3.51 outweighed it, so the final score is &minus;3.74. A share describes how the model uses one input, and that use can differ from what the input means for the animal.</p></details>

@@ -682,7 +682,7 @@ True</pre>
     <p><b>Debug tip.</b> <code>np.dot(u, v)</code> on two vectors gives one number. For the table use <code>np.outer(u, v)</code>, or broadcasting: <code>u[:, None] * v[None, :]</code> (<a href="../t1-python/#broadcast">0.1</a>). Check the result has \(m\) rows and \(n\) columns.</p>
   </div>
       <h4>Where this is used</h4>
-      <p class="used"><b>Used in:</b> the weight gradient of a layer (<a href="../b4-backpropagation/#layers">B4</a>); the update in In-Place test-time training. A chunk of text adds a step size times a sum of outer products, one per token, to a weight matrix (<a href="https://rayhaan1345.github.io/projects/in-place-ttt/primer/#fast">the In-Place TTT primer</a>).</p>
+      <p class="used"><b>Used in:</b> the weight gradient of a layer (<a href="../b4-backpropagation/#layers">B4</a>); the update in In-Place test-time training. A chunk of text adds a step size times a sum of outer products, one per token, to a weight matrix (the In-Place TTT primer).</p>
       <h4>More questions</h4>
       <div class="recall">
         <details><summary>Why is an outer product called rank one?</summary><p>All its rows are multiples of one row, so a single row contains all its information.</p></details>

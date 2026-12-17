@@ -117,7 +117,7 @@
   <p>The MLP has 4,722,432 of a block's 7,087,872 weights, which is 66.6%. Its down projection \(W_2\) alone has 2,359,296. The counts come from PyTorch's own parameter lists (see <a href="data/make_gpt2.py">make_gpt2.py</a>) and add up to the 124,439,808 weights of <a href="../d3-next-token/#distribution">D3</a>.</p>
       <h4>Bridge to my project</h4>
   <div class="bridge">
-    <p><b>Bridge to my project.</b> The matrix \(W_2\) is the down projection: it maps the 3,072 hidden numbers of the MLP back to the stream. In-Place Test-Time Training, a method from ByteDance Seed (Feng and others), treats the down projection of selected MLP blocks as fast weights. It updates them chunk by chunk as the model reads, with a target built from the input. At MBZUAI, in Prof. Salman Khan's group, I am porting the method from text models to a Qwen vision-language model, so that it can adapt to an input after deployment. My primer builds the idea from attention to the update: see <a href="https://rayhaan1345.github.io/projects/in-place-ttt/primer/#block">the block and its MLP</a> and <a href="https://rayhaan1345.github.io/projects/in-place-ttt/primer/">the whole primer</a>. <a href="../d6-long-context/#ttt">D6</a> returns to test-time training.</p>
+    <p><b>Bridge to my project.</b> The matrix \(W_2\) is the down projection: it maps the 3,072 hidden numbers of the MLP back to the stream. In-Place Test-Time Training, a method from ByteDance Seed (Feng and others), treats the down projection of selected MLP blocks as fast weights. It updates them chunk by chunk as the model reads, with a target built from the input. At MBZUAI, in Prof. Salman Khan's group, I am porting the method from text models to a Qwen vision-language model, so that it can adapt to an input after deployment. My primer builds the idea from attention to the update: see the block and its MLP and the whole primer. <a href="../d6-long-context/#ttt">D6</a> returns to test-time training.</p>
   </div>
       <h4>In Python</h4>
   <pre class="code" data-run><code>import numpy as np
@@ -450,7 +450,7 @@ with positions: False</pre>
       <h4>Two more worked examples</h4>
   <p>Worked example 1: GPT-2 small with 1,024 tokens in 16-bit numbers. \(2 \times 12 \times 1{,}024 \times 768 = 18{,}874{,}368\) numbers, times 2 bytes is 37,748,736 bytes. Worked example 2: GPT-2 XL, \(2 \times 48 \times 1{,}024 \times 1{,}600 = 157{,}286{,}400\) numbers, 314,572,800 bytes. An invented Hindi report of 117 tokens (<a href="../d1-tokenisation/#languages">D1</a>) needs \(117 \times 36{,}864 = 4.3\) MB of cache in GPT-2 small, so the window fits about 8 such reports.</p>
       <h4>Bridge to my project</h4>
-<p class="bridge-line">My primer shows the same idea for Qwen3 (<a href="https://rayhaan1345.github.io/projects/in-place-ttt/primer/#kv">generating text and the KV cache</a>).</p>
+<p class="bridge-line">My primer shows the same idea for Qwen3 (generating text and the KV cache).</p>
       <h4>Common mistakes</h4>
   <div class="debug">
     <p><b>Debug tip.</b> Clear the cache when the prompt changes. A stale cache still contains keys and values of the old text, and the model then attends to the old text as well, with no error message. Give the new token its true position (section 3), and check that the length of the cache equals the number of tokens read.</p>
@@ -523,7 +523,7 @@ token-passes for 16 tokens: with cache 16 , without 108</pre>
     <li>nostalgebraist (2020). Interpreting GPT: the logit lens. <a href="https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens">lesswrong.com</a>. The probe, and its stated limits.</li>
     <li>Alammar, J. (2018). The illustrated transformer. <a href="https://jalammar.github.io/illustrated-transformer/">jalammar.github.io/illustrated-transformer</a>. Residuals, positional encoding and the decoder.</li>
     <li>Sanderson, G. (3Blue1Brown). Attention in transformers, step-by-step, Deep Learning chapter 6. <a href="https://www.3blue1brown.com/lessons/attention">www.3blue1brown.com/lessons/attention</a>.</li>
-    <li>Khan, R. A primer on In-Place Test-Time Training. <a href="https://rayhaan1345.github.io/projects/in-place-ttt/primer/">rayhaan1345.github.io/projects/in-place-ttt/primer/</a>. The block, the MLP and the down projection, and the KV cache.</li>
+    <li>Khan, R. A primer on In-Place Test-Time Training. . The block, the MLP and the down projection, and the KV cache.</li>
     <li>The scripts that made the data: <a href="data/make_block.py">make_block.py</a> (the tiny block), <a href="data/make_gpt2.py">make_gpt2.py</a> (GPT-2 numbers, parameter counts and the measured cache) and <a href="data/make_bert.py">make_bert.py</a> (BERT and GPT-2 on one sentence). The sentences are written for this primer.</li>
   </ol>
 </section>
