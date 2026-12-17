@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mumbai AI Lab</title>
-<meta name="description" content="Mumbai AI Lab is a not-for-profit research lab in Navi Mumbai. Its primary focus is marine science, with education as a second focus.">
+<meta name="description" content="Mumbai AI Lab is a not-for-profit research lab in Navi Mumbai. Its research focus is marine science.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mumbai AI Lab">
-<meta property="og:description" content="A not-for-profit research lab in Navi Mumbai working in marine science first, and education second.">
+<meta property="og:description" content="A not-for-profit research lab in Navi Mumbai. Research focus: marine science.">
 <meta property="og:url" content="https://mailab.in/">
 <meta property="og:image" content="https://mailab.in/assets/img/socratic-tutor-icon.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -26,12 +26,9 @@
     </a>
     <ul class="nav">
       <li><a href="#marine">Marine science</a></li>
-      <li><a href="#why">Education</a></li>
-      <li><a href="#method">Method</a></li>
-      <li><a href="#sessions">Sessions</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="primer/">Primer</a></li>
       <li><a href="#updates">Updates</a></li>
-      <li><a href="#plugin">Plugin</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -41,8 +38,8 @@
       <p class="eyebrow">Navi Mumbai &middot; since 2025</p>
       <h1 class="display"><span>Mumbai</span><span>AI Lab</span></h1>
       <p class="deva-name deva" lang="hi">मुंबई एआई लैब</p>
-      <p class="lede">A not-for-profit research lab. Our primary focus is marine science: we study how to adapt open AI models cheaply, so they can serve marine work. Our second focus is education, where we teach students the right ways to use AI.</p>
-      <p class="jump"><a href="#marine">Marine science &darr;</a><a href="#why">Education &darr;</a></p>
+      <p class="lede">A not-for-profit research lab. Our research focus is marine science: we study how to adapt open AI models cheaply, so they can serve marine work. Education is one of our other initiatives.</p>
+      <p class="jump"><a href="#marine">Marine science &darr;</a><a href="#education">Education initiative &darr;</a></p>
     </div>
     <figure style="margin:0;align-self:center;--ink-2:#333;--rule:#d5d5d5;--paper:#fff;--teal:#0f766e;--muted:#555;background:#fff;border-radius:10px;padding:18px;max-width:380px"><svg style="display:block;width:100%" viewBox="0 0 150 172" role="img" aria-labelledby="quad-t">
       <title id="quad-t">A quadrat frame with clams, some of them marked.</title>
@@ -84,106 +81,9 @@
 <main>
 <div class="wrap">
 
-<section id="marine" aria-labelledby="marine-h"><div class="row"><div><h2 class="display" id="marine-h">Marine science</h2><p class="sub">Our primary focus.</p></div><div class="body"><p class="big">We study how to adapt open AI models cheaply, so that marine science can use them.</p><p><b>Fieldwork.</b> An intertidal survey of the Juhu rocky shore, with quadrat sampling and a population estimate for a clam species.</p><p><b>Cheaper adaptation.</b> Rebuilding the optimizer state that open models ship without, to cut the cost of adapting them to marine applications. Under review at TMLR; testing on marine data is the next step.</p><p><b>Adapting while running.</b> A controlled study of test-time training, a route for adjusting a model to new conditions.</p><p><a href="staff/rayhaan/">Read the research page &rarr;</a></p></div></div></section>
+<section id="marine" aria-labelledby="marine-h"><div class="row"><div><h2 class="display" id="marine-h">Marine science</h2><p class="sub">Our research focus.</p></div><div class="body"><p class="big">We study how to adapt open AI models cheaply, so that marine science can use them.</p><p><b>Fieldwork.</b> An intertidal survey of the Juhu rocky shore, with quadrat sampling and a population estimate for a clam species.</p><p><b>Cheaper adaptation.</b> Rebuilding the optimizer state that open models ship without, to cut the cost of adapting them to marine applications. Under review at TMLR; testing on marine data is the next step.</p><p><b>Adapting while running.</b> A controlled study of test-time training, a route for adjusting a model to new conditions.</p><p><a href="staff/rayhaan/">Read the research page &rarr;</a></p></div></div></section>
 
-<section id="why" aria-labelledby="why-h">
-  <div class="row">
-    <div>
-      <h2 class="display" id="why-h">Education</h2>
-      <p class="sub">Our second focus. What studies show about learning with chatbots.</p>
-    </div>
-    <div class="body">
-      <figure class="dialogue" aria-label="Example exchange">
-      <p class="label">How the tutor replies</p>
-      <dl>
-        <dt class="student">Student</dt><dd>Can you solve 2x&sup2; &minus; 5x &minus; 3 = 0 for me?</dd>
-        <dt class="tutor">Tutor</dt><dd class="tutor">Let's work through it. What have you tried so far?</dd>
-        <dt class="student">Student</dt><dd>I tried to factorise it but couldn't find the factors.</dd>
-        <dt class="tutor">Tutor</dt><dd class="tutor">Which two numbers multiply to &minus;6 and add to &minus;5?</dd>
-      </dl>
-      <p class="note">An example exchange with our Socratic Tutor plugin. The student still finds the factors.</p>
-    </figure>
-      <p class="big">A chatbot can answer most school homework in seconds. A student who copies the answer skips the practice that builds the skill. Recent studies measure the cost, and they also show a better way to use the same tools.</p>
-      <div class="stats">
-        <div class="stat">
-          <div class="n display">17%</div>
-          <p>Lower scores on a later exam for high school students who practised maths with an unrestricted chatbot, compared with students who never had one. A version that gave hints instead of answers removed most of that loss.</p>
-          <cite><a href="https://papers.ssrn.com/abstract=4895486">Bastani et al., PNAS, 2025</a></cite>
-        </div>
-        <div class="stat">
-          <div class="n display">2&times;</div>
-          <p>More than double the learning gains of an in-class active-learning lesson, for students in a Harvard physics course who used an AI tutor built on active learning.</p>
-          <cite><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/">Kestin et al., Scientific Reports, 2025</a></cite>
-        </div>
-      </div>
-      <p>The same tool can harm learning or help it, depending on how it is used. We teach the helpful way. The student does the reasoning, and the AI asks questions, checks steps and quizzes recall.</p>
-      <p>Recalling an answer strengthens memory more than rereading it (Roediger and Karpicke, Psychological Science, 2006). For that reason our sessions end with students answering questions.</p>
-    </div>
-  </div>
-</section>
-
-<section id="method" aria-labelledby="method-h">
-  <div class="row">
-    <div>
-      <h2 class="display" id="method-h">The method</h2>
-      <p class="sub">One question at a time. Try the hint ladder below.</p>
-    </div>
-    <div class="body">
-      <ol class="rules">
-        <li><b>Ask what the student has tried.</b> The tutor starts from the student's own attempt.</li>
-        <li><b>Find the one thing that blocks them.</b> Then ask a single question about it.</li>
-        <li><b>Raise the help only when the student stalls.</b> A nudge, then the concept, then a worked step, then the full answer.</li>
-        <li><b>Fade the hints.</b> As the student gets steps right alone, the tutor says less.</li>
-        <li><b>Answer when asked.</b> "Just tell me" gets the full answer, followed by one question on the key step.</li>
-        <li><b>End with recall.</b> A short quiz, or a summary in the student's own words.</li>
-      </ol>
-
-      <div class="ladder" id="ladder">
-        <div class="rail">
-          <h3 class="display">Hint ladder</h3>
-          <ol class="rungs" aria-label="Hint levels">
-            <li data-rung="1"><span>1</span><span>Nudge</span></li>
-            <li data-rung="2"><span>2</span><span>Concept</span></li>
-            <li data-rung="3"><span>3</span><span>Worked step</span></li>
-            <li data-rung="4"><span>4</span><span>Full answer</span></li>
-          </ol>
-          <p class="count" id="hint-count" aria-live="polite">Hints used: 0 of 4</p>
-        </div>
-        <div class="stage">
-          <p class="problem">Problem <b>Solve 2x&sup2; &minus; 5x &minus; 3 = 0</b></p>
-          <ol class="turns" id="turns" aria-live="polite">
-            <li class="tutor"><span class="who">Tutor</span><span class="say">What have you tried so far?</span></li>
-            <li class="student"><span class="who">Student</span><span class="say">I know it is a quadratic. I tried to factorise it, but I can't find the factors.</span></li>
-          </ol>
-          <div class="controls">
-            <button type="button" class="primary" id="hint-next">Give me a hint</button>
-            <button type="button" id="hint-tell">Just tell me</button>
-            <button type="button" id="hint-reset">Start again</button>
-          </div>
-        </div>
-      </div>
-      <p class="ladder-foot">A scripted demonstration of the ladder. With the plugin, Claude follows the same steps on any subject. Facts, definitions and syntax get plain answers, because the questioning is for reasoning.</p>
-    </div>
-  </div>
-</section>
-
-<section id="sessions" aria-labelledby="sessions-h">
-  <div class="row">
-    <div>
-      <h2 class="display" id="sessions-h">Sessions</h2>
-      <p class="sub">For school students.</p>
-    </div>
-    <div class="body">
-      <dl class="facts">
-        <div><dt>When</dt><dd>Alternate Sundays</dd></div>
-        <div><dt>Levels</dt><dd>Three</dd></div>
-        <div><dt>Based in</dt><dd>Navi Mumbai</dd></div>
-        <div><dt>Led by</dt><dd>Rayhaan Khan, founder</dd></div>
-      </dl>
-      <p>Sessions teach the method above with the subjects students study at school. They draw on studies of AI tutoring and retrieval practice. To join, <a href="#contact">write to us</a>.</p>
-    </div>
-  </div>
-</section>
+<section id="education" aria-labelledby="education-h"><div class="row"><div><h2 class="display" id="education-h">Education</h2><p class="sub">One of our other initiatives.</p></div><div class="body"><p>Our education initiative helps students learn the right ways to use AI to study marine science and other subjects.</p><p><a href="education/">How we teach &rarr;</a> &nbsp; <a href="primer/">How AI Learns primer &rarr;</a> &nbsp; <a href="socratic-tutor/">Socratic Tutor &rarr;</a></p></div></div></section>
 
 <section id="updates" aria-labelledby="updates-h">
   <div class="row">
@@ -208,12 +108,12 @@
             <p class="kind">Open source</p>
             <h3 class="display">Socratic Tutor, our plugin for Claude</h3>
             <p>Our first open-source release makes Claude tutor by asking. It has two skills. The socratic-tutor skill guides homework, proofs, code and essays, and quiz-me runs recall practice. The plugin collects no data.</p>
-            <a class="claude-badge" href="#plugin">
+            <a class="claude-badge" href="education/#plugin">
               <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#claude-mark"/></svg>
               <strong>Coming soon to the Claude plugin directory</strong>
               <small>Submitted to Anthropic for review</small>
             </a>
-            <p class="go"><a href="socratic-tutor/">How it works: the report &rarr;</a><a href="https://github.com/Rayhaan1345/socratic-tutor">Read the code &#8599;</a><a href="#plugin">Install it now &darr;</a></p>
+            <p class="go"><a href="socratic-tutor/">How it works: the report &rarr;</a><a href="https://github.com/Rayhaan1345/socratic-tutor">Read the code &#8599;</a><a href="education/#plugin">Install it now &darr;</a></p>
           </div>
         </li>
         <li class="update">
@@ -230,7 +130,7 @@
           <div>
             <p class="kind">The lab</p>
             <h3 class="display">Mumbai AI Lab opens</h3>
-            <p>Rayhaan Khan started the lab to help school students prepare for a future with AI. Learning to study with AI comes first.</p>
+            <p>Rayhaan Khan started the lab to help school students prepare for a future with AI.</p>
           </div>
         </li>
       </ol>
@@ -240,47 +140,6 @@
           <li><b>2024</b><span>Rayhaan&#8217;s STEM Club ran sessions on training a first model, and talks on AI for grade 3 classes.</span></li>
           <li><b>2025</b><span>Rayhaan mentored a grade 9 team at the IIT Bombay National Robotics League. With Arduino control and a small vision model for obstacle avoidance, the team placed first among 68 schools.</span></li>
         </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="plugin" aria-labelledby="plugin-h">
-  <div class="row">
-    <div>
-      <h2 class="display" id="plugin-h">The plugin</h2>
-      <p class="sub">Open source under the MIT licence.</p>
-    </div>
-    <div class="body">
-      <div class="plugin">
-        <img src="assets/img/socratic-tutor-icon.png" alt="Socratic Tutor icon: an orange question mark in a white speech bubble on navy" width="128" height="128">
-        <div>
-          <h3 class="display">Socratic Tutor</h3>
-          <p class="by">by Mumbai AI Lab &middot; version 1.0.0</p>
-          <p>The plugin turns Claude into a tutor that teaches by asking. It finds out what the student has tried, asks the question that leads to the next step and gives the answer once the student has tried or asks for it.</p>
-          <p>It is instructions only. It runs no code, connects to no server and keeps no record of the student between conversations.</p>
-          <p><a href="socratic-tutor/">Read the report on how it works</a>, from the Socratic method and the studies behind it to how a Claude plugin loads its skills.</p>
-          <a class="claude-badge" href="https://github.com/Rayhaan1345/socratic-tutor">
-            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#claude-mark"/></svg>
-            <strong>Coming soon to the Claude plugin directory</strong>
-            <small>Until it is listed, install it from GitHub</small>
-          </a>
-          <div class="install">
-            <div>
-              <h4>Claude Code</h4>
-              <pre><code>/plugin marketplace add Rayhaan1345/socratic-tutor
-/plugin install mailab-socratic-tutor@mumbai-ai-lab</code></pre>
-            </div>
-            <div>
-              <h4>Claude desktop app and claude.ai</h4>
-              <p>Open Customize, then Plugins. Choose Add, then Add marketplace, paste <code>https://github.com/Rayhaan1345/socratic-tutor</code> and install Socratic Tutor by Mumbai AI Lab.</p>
-            </div>
-            <div>
-              <h4>Try it</h4>
-              <p>"I have to solve 2x&sup2; &minus; 5x &minus; 3 = 0 for homework. Can you help?" or "Quiz me on Newton's laws, five questions."</p>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -297,7 +156,7 @@
         <div>
           <h3 class="display">Rayhaan Khan</h3>
           <p class="role">Lead Researcher - Marine Science</p>
-          <p>I am the Lead Researcher for marine science at Mumbai AI Lab. My primary interest is marine science, and my second is education. I work on making open AI models cheaper to adapt, with a first-author manuscript under review at TMLR and a research internship at MBZUAI. I started the lab after founding a STEM Club.</p>
+          <p>I am the Lead Researcher for marine science at Mumbai AI Lab. My research interest is marine science. I work on making open AI models cheaper to adapt, with a first-author manuscript under review at TMLR and a research internship at MBZUAI. I started the lab after founding a STEM Club.</p>
           <p><a href="staff/rayhaan/">My research page &rarr;</a></p>
           <p>Email: <a href="mailto:rayhaan.khan@mailab.in">rayhaan.khan@mailab.in</a></p>
           <p><a href="https://rayhaan1345.github.io">rayhaan1345.github.io &#8599;</a></p>
@@ -313,7 +172,7 @@
       <h2 class="display" id="contact-h">Contact</h2>
     </div>
     <div class="body">
-      <p class="big">To join a session, write to <a href="mailto:rayhaan.khan@mailab.in">rayhaan.khan@mailab.in</a></p>
+      <p class="big">To get in touch, or to join a session, write to <a href="mailto:rayhaan.khan@mailab.in">rayhaan.khan@mailab.in</a></p>
       <p>For problems or ideas about the plugin, <a href="https://github.com/Rayhaan1345/socratic-tutor/issues">open an issue on GitHub</a>.</p>
     </div>
   </div>
@@ -329,7 +188,7 @@
       <p>Navi Mumbai, India</p>
     </div>
     <p><a href="mailto:rayhaan.khan@mailab.in">rayhaan.khan@mailab.in</a> &middot; <a href="https://github.com/Rayhaan1345/socratic-tutor">GitHub</a></p>
-    <p class="legal">Claude is a trademark of Anthropic. Mumbai AI Lab is an independent not-for-profit research lab in marine science and education, and is not affiliated with Anthropic. &copy; 2026 Mumbai AI Lab.</p>
+    <p class="legal">Claude is a trademark of Anthropic. Mumbai AI Lab is an independent not-for-profit research lab focused on marine science, and is not affiliated with Anthropic. &copy; 2026 Mumbai AI Lab.</p>
   </div>
 </footer>
 
