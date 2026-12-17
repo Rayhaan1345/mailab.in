@@ -15,7 +15,7 @@
 <header class="masthead"><div class="wrap bar"><a class="mark" href="../../" aria-label="Mumbai AI Lab, home">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="8" width="54" height="40" rx="11" fill="#fff"/><path d="M14 44 L10 58 L28 47 Z" fill="#fff"/><text x="32" y="39" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="31" fill="#e8743b">?</text></svg>
       <span>MAiL</span>
-    </a><ul class="nav"><li><a href="#research">Research</a></li><li><a href="../../">The lab</a></li></ul></div></header>
+    </a><ul class="nav"><li><a href="#research">Research</a></li><li><a href="#teaching">Teaching and open source</a></li><li><a href="../../">The lab</a></li></ul></div></header>
 <main><div class="wrap">
 <section id="profile" aria-labelledby="profile-h"><div class="row"><div><h2 class="display" id="profile-h">Rayhaan Khan</h2><p class="sub">Lead Researcher - Marine Science</p></div><div class="body"><div class="person"><img src="../../assets/img/rayhaan.jpg" alt="Portrait of Rayhaan Khan" width="150" height="152"><div>
 <p>My primary research interest is marine science, and my second is education. Open AI models could help marine work, such as naming species in survey photos, but adapting them takes computing that small labs rarely have. I study how to make that adaptation cheaper.</p>
@@ -62,6 +62,7 @@
 <p><b>Why it matters for marine science.</b> Test-time training could let a model adjust to a new site or season while it runs. On Qwen3-4B the update itself added very little, so retraining with rebuilt optimizer state looks like the better route for now.</p>
 <p>I continued pre-training Qwen3-4B for 3 billion tokens with and without the module, on identical data in identical order, then evaluated the trained model with its update on and off. Switching the update off changes the RULER score by at most 0.4 points up to 64k tokens, so the gains come from training with the module.</p>
 <p><a href="https://github.com/Rayhaan1345/inplace-ttt-study/blob/main/paper/main.pdf">Report (PDF) &#8599;</a> &nbsp; <a href="https://github.com/Rayhaan1345/inplace-ttt-study">Code &#8599;</a></p><figure style="margin:18px 0"><div style="background:#fff;border-radius:10px;padding:12px"><img src="../../assets/img/research/ttt-overview.png" alt="Study design: two arms trained on identical data, evaluated with the update on and off" style="display:block;width:100%;height:auto"></div><figcaption style="font-size:15px;opacity:.8;margin-top:8px"><b>Study design.</b> The comparison splits the gain into the test-time update and the training with the module.</figcaption></figure></div></div></section>
+<section id="teaching" aria-labelledby="teaching-h"><div class="row"><div><h2 class="display" id="teaching-h">Teaching and open source</h2><p class="sub">The education work.</p></div><div class="body"><p><b>Socratic Tutor.</b> An open-source plugin for Claude that tutors by asking questions, with a second skill for recall practice. <a href="../../socratic-tutor/">Report &rarr;</a> &nbsp; <a href="https://github.com/Rayhaan1345/socratic-tutor">Code &#8599;</a></p><p><b>How AI Learns.</b> A free interactive primer on how machine learning works. <a href="../../primer/">Read it &rarr;</a></p></div></div></section>
 </div></main>
 <footer class="site">
   <div class="wrap">
